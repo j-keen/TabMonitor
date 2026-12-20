@@ -2,6 +2,16 @@
 
 안드로이드 태블릿에 PC의 두 번째 바탕 화면을 띄우세요. USB 또는 같은 Wi-Fi에서 창을 옮겨 쓰거나 화면을 복제할 수 있습니다.
 
+## AI와 함께 연결하기
+
+아래 상자를 복사해 사용하는 AI 채팅에 붙여 넣으세요. 이미 설치했다면 멈춘 단계나 오류 문구만 덧붙이면 됩니다.
+
+```text
+https://raw.githubusercontent.com/j-keen/TabMonitor/main/AI-SETUP.md 를 읽고 내 PC와 태블릿에 맞게 탭모니터 연결을 도와줘. 직접 확인할 수 없는 정보만 물어보고, 한 번에 한 단계씩 진행해 줘. 마지막에는 PC와 태블릿에 서로 다른 창이 뜨는지 같이 확인해 줘.
+```
+
+링크를 읽지 못하는 AI에는 [AI 연결 가이드](AI-SETUP.md)의 내용을 복사해 주세요. 일반 채팅에서는 사용자가 화면을 보고 직접 조작합니다. 계정, 비밀번호, PIN, 전체 로그는 보내지 마세요.
+
 ## [Windows 설치 파일 다운로드 (약 69 MB)](https://github.com/j-keen/TabMonitor/releases/download/v0.9.0-beta.1/TabMonitor-Setup.exe)
 
 **첫 공개 베타 · Windows 11 x64 권장 · 태블릿 한 대**  
